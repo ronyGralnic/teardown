@@ -1,0 +1,158 @@
+{
+ "title": "The studio that never pays upfront",
+ "subtitle": "A teardown of YouTube's business model: how a platform that funds no show in advance became the biggest player in America's living room, what protects it, and where it could break.",
+ "classification": "Public · educational analysis",
+ "to": "Anyone who wants to understand how YouTube makes money",
+ "from": "Teardown",
+ "re": "YouTube's business model, and whether Hollywood can copy it",
+ "disclaimer": "Educational analysis, not investment advice. Facts come from the report and the sources marked next to them. Any number marked “illustrative” or “assumption” is ours, to teach a method, not to value a stock.",
+ "bottomLine": "YouTube is beating Hollywood not because it earns more per show, but because it almost never pays upfront. Its costs move with its revenue, so it has no years of flops. The advantage is real, but it is eroding exactly where rivals attack: when YouTube starts paying creators upfront to keep them.",
+ "thesis": [
+  "**Model:** a three-sided platform. It keeps 45–55% of revenue; the rest goes to the creator, with no advance.",
+  "**Scale:** $60bn revenue in 2025 (Netflix: $45bn). 15.8% of all US TV viewing time.",
+  "**Unit:** thinner margins than a streamer, but near-zero acquisition cost. A far higher LTV:CAC ratio (illustrative).",
+  "**Risk:** across 400 simulated seasons the studio loses in 43% of them, the platform in none. A $5m-per-show exclusivity payment flips the picture."
+ ],
+ "verdict": "A strong model with a real moat (data and network), and one weak point worth tracking: the share of creator payouts guaranteed upfront.",
+ "watch": ["Share of creator payouts guaranteed upfront", "YouTube's share in Nielsen's TV data", "How many top creators launch a new show at a rival"],
+ "company": {
+  "tagline": "A video platform owned by Google (Alphabet). It sells attention to advertisers and subscriptions to viewers, and shares the revenue with whoever made the content.",
+  "rows": [
+   ["What it does", "Lets anyone upload video, uses a recommendation algorithm to match every viewer with what to watch, and sells advertising and subscriptions."],
+   ["For whom", "Three sides at once: viewers (free or Premium), creators (from hobbyists to 100-person studios like Smosh) and advertisers."],
+   ["At what price", "Viewers: free with ads, or a paid subscription. Creators: no upfront payment; YouTube keeps 45–55% of ad and channel-subscription revenue."],
+   ["Where people watch", "Increasingly in the living room, on the TV screen, not just on phones."]
+  ],
+  "figures": [
+   ["$60bn", "2025 revenue from ads and subscriptions (Netflix: $45bn)", "Report"],
+   ["$28bn", "2025 content spend, estimated (Netflix: $18bn)", "KPMG via report"],
+   ["15.8%", "of US TV viewing time, Aug 2026; double early 2023", "Nielsen via report"],
+   ["45–55%", "YouTube's cut of ad and subscription revenue", "Report"]
+  ],
+  "dollar": "Follow $100 of ad money: on a long video the creator gets $55 and YouTube $45; on Shorts the creator pool gets $45 and YouTube $55. A classic streamer paid the whole budget before anyone watched."
+ },
+ "canvas": {
+  "a": "YouTube", "b": "Classic studio-streamer",
+  "labels": {"problem": "Problem", "solution": "Solution", "uvp": "Unique value proposition", "unfair": "Unfair advantage", "segments": "Customer segments", "metrics": "Key metrics", "channels": "Channels", "costs": "Cost structure", "revenue": "Revenue streams"},
+  "blocksA": {
+   "problem": ["Creators: no way to reach an audience and earn without a gatekeeper", "Viewers: want endless relevant video, free", "Advertisers: want attention at scale, on TV too"],
+   "solution": ["Open uploads", "Recommendation algorithm", "Revenue share for creators", "AI tools: editing, dubbing, product tagging"],
+   "uvp": ["Viewers: everything you want to watch, free, tailored", "Creators: an audience and a share of revenue, no permission needed"],
+   "unfair": ["Data flywheel", "Google's infrastructure and AI", "Zero upfront payment for content"],
+   "segments": ["Free viewers (most of the audience)", "Premium subscribers", "Creators", "Advertisers"],
+   "metrics": ["Watch time; share of TV (15.8%)", "Revenue ($60bn)", "Creator earnings", "Paid subscribers"],
+   "channels": ["Google search and Android defaults", "Smart-TV apps", "Creators bring their own audience", "Shorts"],
+   "costs": ["Creators' share of revenue", "Content spend ≈ $28bn (KPMG)", "Servers and network", "Sports rights, exclusivity payments"],
+   "revenue": ["Advertising", "Subscriptions: Premium and channel memberships", "Bundles: Peacock's ad tier free for Premium from next year", "Sports"]
+  },
+  "diffs": [
+   ["Cost structure", "Mostly variable: paid only after revenue exists", "Mostly fixed: production budgets paid before release; a flop is a full loss"],
+   ["Channels", "Audience arrives without paid acquisition", "Every subscriber is bought with marketing, and re-bought after churning"],
+   ["Unique value proposition", "For creators: audience + revenue share, no gatekeeper", "For creators: a big budget upfront, which makes the studio the risk-bearer"],
+   ["Unfair advantage", "Data that money cannot buy", "Library, brands and stars: strong, but purchasable"],
+   ["Customer segments", "Most viewers pay nothing; advertisers pay for them", "Almost every viewer pays; no large free tier"]
+  ]
+ },
+ "unit": {
+  "presets": {"yt": "YouTube Premium (illustrative)", "nf": "Mature streamer, Netflix-inspired", "young": "Young streamer (illustrative)", "broken": "Unprofitable subscriber"},
+  "sources": {
+   "yt": "US price rose to $15.99 in 2026; lower abroad and in family plans, so $10 assumed. 150m+ Music & Premium subscribers incl. trials. Margin, churn and CAC are assumptions.",
+   "nf": "ARPU: $45.2bn ÷ ~315m members ÷ 12 ≈ $12 (our calculation). Churn 2%/month: Antenna, 2026. Margin and CAC: assumptions.",
+   "young": "5% monthly churn is what Antenna measured at services like Paramount+ and HBO Max. Other values: assumptions.",
+   "broken": "Deliberate example of a business where every new subscriber deepens the loss."
+  },
+  "lesson": "YouTube's margin is lower because half the revenue goes to creators, yet its ratio is the best because it barely pays to acquire a subscriber. The calculator hides the bigger difference: for a classic streamer, content is a fixed cost paid upfront, and it does not appear here at all."
+ },
+ "risk": {
+  "intro": "Two models fund the same season of 20 shows. The studio pays each show's budget upfront and keeps all revenue. The platform pays nothing upfront and keeps a share of revenue, like YouTube. 400 simulated seasons, mulberry32 seed 47.",
+  "studio": "Studio (pays upfront)", "platform": "Platform (revenue share)",
+  "lesson": "The studio loses in 43% of seasons, because every flop is a lost budget. The platform never loses and even earns more on average. Production cost did not vanish: it moved to creators, spread across millions who each make a small bet. Add exclusivity payments and the picture flips: at $2m per show the first losing seasons appear; at $5m YouTube is worse off than the studio, because it paid upfront but keeps only 45%."
+ },
+ "moat": {
+  "nodes": ["More content", "More data", "Better recommendations", "More viewing", "More revenue", "More money for creators"],
+  "threats": [["Netflix and Sony poach creators", "breaks: creator money → content on YouTube"], ["TikTok, Instagram and Netflix compete for the same screen time", "breaks: recommendations → viewing"], ["YouTube pays upfront for exclusivity", "breaks: revenue → creators becomes a fixed commitment"]],
+  "moats": [
+   ["Data flywheel", "Years of viewing that cannot be bought; a newcomer starts with no history.", "Could a rival with $1bn replicate it in two years? No."],
+   ["Two-sided network", "Creators come for viewers, viewers come for creators.", "When Netflix poaches a top creator, does the audience follow?"],
+   ["Zero upfront risk", "Costs move with revenue; no flop sinks the year.", "What share of creator payouts is guaranteed upfront?"],
+   ["Google infrastructure and AI", "Dubbing, editing and product tagging that grow creator revenue, not just cut costs.", "Do the tools raise creator income more than rivals' offers?"],
+   ["The living room", "YouTube is on every smart TV and viewers are used to opening it there.", "Do Instagram for TV and TikTok series move Nielsen's numbers?"],
+   ["Creator loyalty", "Creators are independent businesses and can multi-home.", "How many top creators launch a new show off YouTube?"],
+   ["Content exclusivity", "Almost none; hence the reported multi-million offers for exclusive shows.", "Exclusivity bought with money can be bought back with money."]
+  ]
+ },
+ "breaks": [
+  ["Creator poaching", "Netflix committed $1bn to creator deals, sometimes paying large sums upfront; Sony hired the YouTube executive who took hits to cinemas.", "Top creators launching new shows at a rival.", "Offer what rivals cannot: data, audience and revenue-growing tools, not just a bigger cheque."],
+  ["Exclusivity erodes the advantage", "YouTube reportedly offers millions for exclusive shows; every such dollar is an upfront payment, exactly what protected it from flops.", "The share of creator payouts guaranteed upfront.", "Recoupable advances against future revenue, not sums lost if the show fails."],
+  ["War for the living room", "TikTok is developing ten long-form series with Fox's Tubi; Meta brought Instagram to smart TVs and is testing horizontal videos up to 90 minutes.", "YouTube's TV share stops rising.", "Invest in what fits the living room: long shows, sports, bundles like Peacock."],
+  ["AI backlash", "Surveys suggest audiences are put off by AI-heavy content, and YouTube leads in using it.", "Falling viewing of dubbed versions; complaints about “manufactured” content.", "Clear labelling, creator choice, and AI that grows revenue rather than replacing creativity."],
+  ["Ad-market dependence", "Much revenue is advertising, which falls in recessions; but creator costs fall with it, being a share of revenue.", "Ad prices (CPM) falling for several quarters.", "Grow subscriptions and bundles, which are steadier."],
+  ["Creators become studios", "Creators invest in longer, costlier shows and hire staff; the risk moves to them, and if they fail they will look for someone who pays upfront.", "Large creators laying off staff or closing studios.", "Production finance recouped from revenue; loans to creators backed by viewing data."]
+ ],
+ "build": {
+  "name": "Opening Night (fictional product)",
+  "headline": "Opening Night: fans buy the ticket first, and only then does the cinema commit",
+  "summary": "A service that turns a creator's followers into proven cinema demand, city by city. Fans pledge a ticket; when a city crosses a threshold, screenings are booked; if not, the money is returned. YouTube's logic applied to cinemas: pay only when there is demand.",
+  "why": "Iron Lung, Backrooms and Obsession showed creator films can succeed in cinemas, and Sony is hiring to turn creators into filmmakers. Demand exists; the infrastructure does not.",
+  "faq": [
+   ["Why won't YouTube build it?", "It might; that is the biggest risk. So we start with cinemas, where YouTube has no relationships, and build an edge in contracts with them."],
+   ["How does it make money?", "A fee per ticket sold (8% in the pilot, an assumption), later regional demand data that distributors pay for."],
+   ["Biggest risk?", "Pledges not converting into tickets. The pilot measures conversion and stops if it is too low."]
+  ],
+  "kill": "When I would quit: if fewer than 40% of pledges convert into tickets in the pilot, or if cinema chains will not allocate screens based on pledges."
+ },
+ "share": {"title": "Who holds the living-room screen", "youtube": "YouTube", "big4": "Big 4 combined", "note": "Rebuilt from the Nielsen data in the report. Only two points are exact (15.8% in Aug 2026, and half that in early 2023); the rest is an approximate reading of a chart. Big 4 = Netflix, Disney (incl. Hulu), Paramount and WBD."},
+ "takeaways": [
+  ["Business", "The key question is who pays upfront", "YouTube and Hollywood sell the same thing, screen time. The difference is who absorbs the flops. A model whose costs move with revenue survives a bad year without cuts."],
+  ["Technology", "AI to earn more, not just to save", "Netflix uses AI to trim production costs; YouTube uses it to grow creator revenue through dubbing and product tagging. Same technology, opposite strategy."],
+  ["Human", "Creators are businesses, not talent", "Smosh tripled its headcount while studios lay off staff. When creators become studios, their loyalty becomes a matter of contract."],
+  ["Professional", "An average without the spread is half an answer", "Only by running hundreds of scenarios do you see that the studio loses in almost half the seasons and the platform in none."]
+ ],
+ "methodology": [
+  "Facts from The Economist report of 14 November 2026. Every number is marked as reported, calculated or assumed.",
+  "The viewing chart is rebuilt: two exact points from the report, the rest an approximate reading of Nielsen's chart. No chart was copied.",
+  "Unit economics: LTV = ARPU × margin ÷ churn, undiscounted. The cumulative-profit curve weights each month by the chance the subscriber is still active.",
+  "Risk engine: 400 seasons of 20 shows, mulberry32 seed 47. The same code runs in the browser and in this document (tools/econ.py).",
+  "Moat and risk scores are our assessment, each with a rationale and a test."
+ ],
+ "assumptions": [
+  "A hit earns $60m on average and a flop $3m; a show's budget is $10m. Illustrative, not industry data.",
+  "YouTube Premium scenario: ARPU $10, margin 40%, churn 3%, CAC $8. Only the US price and subscriber count are sourced.",
+  "Netflix-inspired scenario: ARPU calculated from public figures, churn from Antenna, margin and CAC assumed.",
+  "In the simulation the studio keeps 100% of revenue. In reality it shares some, so the picture here is generous to the studio."
+ ],
+ "openQuestions": [
+  "How much of KPMG's $28bn is guaranteed upfront rather than revenue share?",
+  "Does an audience that follows a creator to the cinema come back for that creator's second film?",
+  "Does auto-dubbing grow net viewing, or only shift it between languages?"
+ ],
+ "glossary": {
+  "cac": "Customer acquisition cost: marketing, discounts and trials spent per new customer.",
+  "ltv": "Lifetime value: what a customer leaves you over their whole tenure after direct costs; simply, monthly contribution ÷ monthly churn.",
+  "churn": "The share of customers who leave in a period, usually per month.",
+  "arpu": "Average revenue per user: revenue in a period ÷ users or subscribers.",
+  "gross-margin": "The share of revenue left after the product's direct costs.",
+  "payback": "Months for a customer to repay their acquisition cost.",
+  "break-even": "The point where cumulative revenue exactly covers costs.",
+  "revenue-share": "A deal where each side gets a fixed percentage of actual revenue instead of a fixed sum upfront.",
+  "upfront": "Paying for content before it is made or aired, regardless of how many watch. Whoever pays upfront carries the risk.",
+  "two-sided": "A business that connects two groups that need each other and profits from the connection.",
+  "flywheel": "A closed loop where each step strengthens the next, so the business gains momentum.",
+  "moat": "An advantage that makes it hard for rivals to take customers, even with more money.",
+  "network-effect": "A product becomes more valuable to each user as more users join.",
+  "multi-homing": "Users or suppliers active on several competing platforms at once; it weakens network effects.",
+  "monte-carlo": "Running the same model hundreds of times with random numbers to see the whole range of outcomes.",
+  "lean-canvas": "A one-page, nine-block template describing a business model (Ash Maurya's adaptation of the Business Model Canvas).",
+  "prfaq": "Planning a product by first writing its launch press release and FAQ; associated with Amazon.",
+  "advance": "An upfront payment deducted from the creator's future revenue until covered.",
+  "cpm": "Cost per mille: what an advertiser pays per thousand ad impressions."
+ },
+ "references": [
+  "The Economist, “From ‘Backrooms’ to living rooms”, Business, 14 November 2026.",
+  "YouTube, YouTube Partner Program terms (revenue share: 55% long-form, 45% Shorts).",
+  "Netflix, Q1–Q3 2026 shareholder letters (revenue, operating margin).",
+  "MediaPost, “Netflix monthly subscriber churn still lowest at 2%” (Antenna data), 2026.",
+  "Music Business Worldwide, YouTube Music and Premium surpass 150 million subscribers, 2026.",
+  "TechCrunch, YouTube Premium price increase in the US, April 2026."
+ ]
+}
